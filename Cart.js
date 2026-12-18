@@ -379,6 +379,17 @@
         updateBadge();
     };
 
+    const clearOrder = (message = "") => {
+        order = [];
+        statusMessage = message;
+        appliedPromoCode = "";
+        promoInput.value = "";
+        promoStatus.textContent = "";
+        promoStatus.classList.remove("is-success", "is-error");
+        saveOrder();
+        renderOrder();
+    };
+
     const openOrder = () => {
         renderOrder();
         if (!dialog.open) {
@@ -461,6 +472,7 @@
             receiptItemsElement.append(row);
         });
 
+        clearOrder("Payment marked complete. Your order list has been cleared.");
         paymentDialog.close();
         receiptDialog.showModal();
     });
@@ -584,14 +596,7 @@
     });
 
     clearButton.addEventListener("click", () => {
-        order = [];
-        statusMessage = "";
-        appliedPromoCode = "";
-        promoInput.value = "";
-        promoStatus.textContent = "";
-        promoStatus.classList.remove("is-success", "is-error");
-        saveOrder();
-        renderOrder();
+        clearOrder();
     });
 
     document.addEventListener("click", (event) => {

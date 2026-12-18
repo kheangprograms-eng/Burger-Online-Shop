@@ -33,7 +33,18 @@
 
 .logo-icon {
     display: inline-block;
-    font-size: 29px;
+    width: 32px;
+    height: 32px;
+    flex: none;
+    object-fit: contain;
+}
+
+.brand-mark {
+    display: inline-block;
+    width: 1.65em;
+    height: 1.65em;
+    margin-right: 0.25em;
+    vertical-align: middle;
 }
 
 .logo strong {

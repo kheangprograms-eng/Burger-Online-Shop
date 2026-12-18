@@ -11,10 +11,10 @@ const originalGrids = Array.from(document.querySelectorAll(".hero-container"));
 const comingSoonCards = new Set(comingSoonGrid ? comingSoonGrid.querySelectorAll(".hero-card") : []);
 const menuCards = originalGrids.flatMap((grid) => Array.from(grid.querySelectorAll(".hero-card")));
 const categories = [
-    { id: "burger", title: "Burgers", icon: "🍔", label: "BURGERS", description: "Made fresh with premium ingredients and stacked with flavor." },
-    { id: "drink", title: "Drinks", icon: "🥤", label: "DRINKS", description: "A refreshing sip to pair with your favorite meal." },
-    { id: "chicken", title: "Chicken", icon: "🍗", label: "CHICKEN", description: "Golden, savory favorites prepared fresh to order." },
-    { id: "sides", title: "Sides", icon: "🍟", label: "SIDES", description: "A delicious little extra to make your meal complete." },
+    { id: "burger", title: "Burgers", icon: "icon-burger", label: "BURGERS", description: "Made fresh with premium ingredients and stacked with flavor." },
+    { id: "drink", title: "Drinks", icon: "icon-drink", label: "DRINKS", description: "A refreshing sip to pair with your favorite meal." },
+    { id: "chicken", title: "Chicken", icon: "icon-chicken", label: "CHICKEN", description: "Golden, savory favorites prepared fresh to order." },
+    { id: "sides", title: "Sides", icon: "icon-fries", label: "SIDES", description: "A delicious little extra to make your meal complete." },
 ];
 let selectedCategory = "all";
 
@@ -23,6 +23,18 @@ const createGrid = (cards) => {
     grid.className = "hero-container";
     cards.forEach((card) => grid.append(card));
     return grid;
+};
+
+const createIcon = (name, className) => {
+    const svgNamespace = "http://www.w3.org/2000/svg";
+    const icon = document.createElementNS(svgNamespace, "svg");
+    const use = document.createElementNS(svgNamespace, "use");
+    icon.setAttribute("class", className);
+    icon.setAttribute("viewBox", "0 0 24 24");
+    icon.setAttribute("aria-hidden", "true");
+    use.setAttribute("href", `/site-icons.svg#${name}`);
+    icon.append(use);
+    return icon;
 };
 
 const cardsByCategory = new Map(categories.map((category) => [category.id, []]));
@@ -344,7 +356,7 @@ categories.forEach((category) => {
     const heading = document.createElement("h2");
     heading.className = "menu-section-title";
     heading.id = `menu-section-${category.id}`;
-    heading.innerHTML = `<span aria-hidden="true">${category.icon}</span> ${category.title}`;
+    heading.append(createIcon(category.icon, "menu-section-icon"), document.createTextNode(category.title));
     section.append(heading);
 
     const cards = cardsByCategory.get(category.id);

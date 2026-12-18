@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bun" x1="13" y1="11" x2="35" y2="23" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36A"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="12" y1="26" x2="36" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE16B"/>
+      <stop offset="1" stop-color="#FFAA22"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="14" fill="#21170D" stroke="#573712" stroke-width="1.5"/>
+  <path d="M11 21.5C11.8 14.8 17.1 11 24 11s12.2 3.8 13 10.5H11Z" fill="url(#bun)"/>
+  <path d="M18 16.4h.1m5.9-2.2h.1m6.1 2.2h.1" stroke="#8B4A13" stroke-linecap="round" stroke-width="1.8"/>
+  <path d="M10 23.5h28v3.2l-4.2 2-4.1-1.6-5.7 2.1-5.4-2.1-4.4 1.6-4.2-2v-3.2Z" fill="#82C95B"/>
+  <path d="M11 28h26v4H11z" fill="#6F3824"/>
+  <path d="m12 31.8 6.1 1.3 5.2-1.2 5.3 1.2 7.4-1.3v3.1c0 1.1-.9 2-2 2H14c-1.1 0-2-.9-2-2v-3.1Z" fill="url(#cheese)"/>
+</svg>

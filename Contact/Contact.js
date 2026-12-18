@@ -33,6 +33,6 @@ contactForm.addEventListener("submit", (event) => {
     }
 
     const name = contactForm.elements.fullName.value.trim();
-    contactFormStatus.textContent = `Thanks, ${name}. Your form is valid, but this demo does not send messages. Please contact us by phone or email.`;
+    contactFormStatus.textContent = `Thank you, ${name}! We appreciate you taking the time to reach out. We hope to welcome you to Kotlin Burger soon.`;
     contactFormStatus.classList.add("is-visible");
 });

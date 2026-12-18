@@ -335,7 +335,12 @@ main {
     border: 1px solid rgba(255, 149, 0, 0.16);
     border-radius: 18px;
     background: rgba(255, 149, 0, 0.08);
-    font-size: 35px;
+}
+
+.why-icon svg {
+    width: 32px;
+    height: 32px;
+    color: #ffac35;
 }
 
 .why-card h3 {
