@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="../About/About.CSS">
+    <link rel="stylesheet" href="../Navbar.CSS">
+    <link rel="stylesheet" href="../Cart.CSS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="../Home/Home.HTML" class="logo">
+            <span class="logo-icon" aria-hidden="true">🍔</span>
+            <span>Kotlin <strong>Burger</strong></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="../Home/Home.HTML">Home</a>
+            <a href="../Menu/Menu.HTML">Menu</a>
+            <a class="active" aria-current="page" href="../About/About.HTML">About</a>
+            <a href="../Offer/Offer.HTML">Offers</a>
+            <a href="../Contact/Contact.HTML">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#" class="cart" aria-label="Shopping cart">🛒</a>
+            <a href="../Menu/Menu.HTML" class="order-btn">Order Now <span>➜</span></a>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- OUR STORY SECTION -->
+        <section class="story-section">
+
+            <div class="story-image" data-reveal="left">
+                <img src="./img/banner.webp" alt="Our Burger Story">
+                <div class="story-badge">
+                    <span aria-hidden="true">🔥</span>
+                    <span><strong>Made fresh</strong><small>served with love</small></span>
+                </div>
+            </div>
+
+            <div class="story-content" data-reveal="right">
+                <span class="section-label">OUR STORY</span>
+                <h2>Passion for <span>Great Taste</span></h2>
+
+                <p>
+                    Kotlin Burger was created with one simple mission:
+                    to make every burger unforgettable. We believe
+                    great food starts with fresh ingredients, quality
+                    products, and a passion for cooking.
+                </p>
+
+                <p>
+                    From our kitchen to your table, every burger is
+                    prepared with care and served with love.
+                </p>
+
+                <a href="../Menu/Menu.HTML" class="story-btn">Discover Our Menu <span aria-hidden="true">→</span></a>
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="why-section">
+
+            <div class="section-heading" data-reveal>
+                <span class="section-label">WHY KOTLIN BURGER?</span>
+                <h2>Why Choose <span>Us?</span></h2>
+                <p>We make every bite special.</p>
+            </div>
+
+            <div class="why-container">
+
+                <div class="why-card" data-reveal>
+                    <div class="why-icon">🌿</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use quality ingredients to create delicious burgers.</p>
+                </div>
+
+                <div class="why-card" data-reveal>
+                    <div class="why-icon">👨‍🍳</div>
+                    <h3>Expert Chefs</h3>
+                    <p>Every burger is carefully prepared with passion.</p>
+                </div>
+
+                <div class="why-card" data-reveal>
+                    <div class="why-icon">⚡</div>
+                    <h3>Fast Service</h3>
+                    <p>Enjoy your favorite burgers without waiting too long.</p>
+                </div>
+
+                <div class="why-card" data-reveal>
+                    <div class="why-icon">❤️</div>
+                    <h3>Made With Love</h3>
+                    <p>We put care and dedication into every meal.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+        <section class="stats-section">
+
+            <div class="section-heading" data-reveal>
+                <span class="section-label">OUR ACHIEVEMENTS</span>
+                <h2>Our Numbers Speak <span>For Us</span></h2>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card" data-reveal>
+                    <h2>10+</h2>
+                    <p>Burger Types</p>
+                </div>
+
+                <div class="stat-card" data-reveal>
+                    <h2>500+</h2>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div class="stat-card" data-reveal>
+                    <h2>100%</h2>
+                    <p>Fresh Ingredients</p>
+                </div>
+
+                <div class="stat-card" data-reveal>
+                    <h2>5★</h2>
+                    <p>Food Quality</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEET OUR TEAM -->
+        <section class="team-section">
+
+            <div class="section-heading" data-reveal>
+                <span class="section-label">THE PEOPLE BEHIND OUR FOOD</span>
+                <h2>Meet Our <span>Team</span></h2>
+                <p>The people who make every burger special.</p>
+            </div>
+
+            <div class="team-container">
+
+                <article class="team-card" data-reveal
+                    data-story="Alex leads the kitchen with a love for bold flavors and carefully made comfort food. He is always testing fresh combinations, then bringing the team together to make sure every burger leaves the kitchen just right.">
+                    <img src="./img/headchef.png" alt="" aria-hidden="true">
+                    <div class="team-info" aria-hidden="true">
+                        <h3>Alex Johnson</h3>
+                        <p>Head Chef</p>
+                        <span class="team-story-hint">Read Alex's story <span aria-hidden="true">→</span></span>
+                    </div>
+                    <button class="team-card-trigger" type="button" aria-label="Read Alex Johnson's story"
+                        aria-haspopup="dialog"></button>
+                </article>
+
+                <article class="team-card" data-reveal
+                    data-story="David believes a great burger is all about balance: a crisp bite, a juicy center, and a sauce that brings it all together. He brings curiosity and care to the kitchen, making each recipe feel like something worth sharing.">
+                    <img src="./img/chef.png" alt="" aria-hidden="true">
+                    <div class="team-info" aria-hidden="true">
+                        <h3>David Smith</h3>
+                        <p>Restaurant Chef</p>
+                        <span class="team-story-hint">Read David's story <span aria-hidden="true">→</span></span>
+                    </div>
+                    <button class="team-card-trigger" type="button" aria-label="Read David Smith's story"
+                        aria-haspopup="dialog"></button>
+                </article>
+
+                <article class="team-card" data-reveal
+                    data-story="Sarah makes sure every visit feels welcoming, from the first hello to the last bite. She keeps the restaurant running smoothly and listens closely to guests, so the team can make each meal a little more special.">
+                    <img src="./img/manager.png" alt="" aria-hidden="true">
+                    <div class="team-info" aria-hidden="true">
+                        <h3>Sarah Wilson</h3>
+                        <p>Manager</p>
+                        <span class="team-story-hint">Read Sarah's story <span aria-hidden="true">→</span></span>
+                    </div>
+                    <button class="team-card-trigger" type="button" aria-label="Read Sarah Wilson's story"
+                        aria-haspopup="dialog"></button>
+                </article>
+
+            </div>
+
+        </section>
+
+        <dialog class="team-story-dialog" id="team-story-dialog" aria-labelledby="team-story-name"
+            aria-describedby="team-story-text">
+            <div class="team-story-layout">
+                <div class="team-story-portrait">
+                    <img id="team-story-image" alt="">
+                </div>
+                <div class="team-story-content">
+                    <button class="team-story-close" type="button" aria-label="Close team story">×</button>
+                    <span class="section-label">MEET THE TEAM</span>
+                    <h2 id="team-story-name"></h2>
+                    <p class="team-story-role" id="team-story-role"></p>
+                    <p id="team-story-text"></p>
+                </div>
+            </div>
+        </dialog>
+
+
+        <!-- FINAL CALL TO ACTION -->
+        <section class="about-cta" data-reveal>
+
+            <span class="section-label">YOUR NEXT FAVORITE BURGER</span>
+
+            <h2>Hungry? Let's Make It <span>Delicious!</span></h2>
+
+            <p>Discover our delicious burgers and find your new favorite.</p>
+
+            <a href="../Menu/Menu.HTML" class="cta-btn">
+                Explore Our Menu <span aria-hidden="true">→</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="offers-footer" id="contact">
+        <a href="../Home/Home.HTML" class="footer-logo">🍔 Kotlin <span>Burger</span></a>
+        <p>Fresh flavor, made for sharing.</p>
+        <a href="../Menu/Menu.HTML">Explore the menu <span aria-hidden="true">→</span></a>
+    </footer>
+
+    <script src="About.js"></script>
+    <script src="../Cart.js"></script>
+</body>
+
+</html>

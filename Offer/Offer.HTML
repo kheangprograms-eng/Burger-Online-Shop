@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House | Offers</title>
+
+    <link rel="stylesheet" href="Offer.CSS">
+    <link rel="stylesheet" href="../Navbar.CSS">
+    <link rel="stylesheet" href="../Cart.CSS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav-barr  -->
+    <header class="navbar">
+        <a href="../Home/Home.HTML" class="logo">
+            <span class="logo-icon" aria-hidden="true">🍔</span>
+            <span>Kotlin <strong>Burger</strong></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="../Home/Home.HTML">Home</a>
+            <a href="../Menu/Menu.HTML">Menu</a>
+            <a  href="../About/About.HTML">About</a>
+            <a class="active" aria-current="page" href="../Offer/Offer.HTML">Offers</a>
+            <a href="../Contact/Contact.HTML">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#" class="cart" aria-label="Shopping cart">🛒</a>
+            <a href="../Menu/Menu.HTML" class="order-btn">Order Now <span>➜</span></a>
+        </div>
+    </header>
+
+    <main class="offers-page">
+        <section class="offers-hero" aria-labelledby="offers-title">
+            <div class="offers-hero-copy">
+                <span class="eyebrow"><span class="eyebrow-dot"></span> SPECIAL OFFERS</span>
+                <h1 id="offers-title">Delicious Deals,<br><span>Just for You.</span></h1>
+                <p>Big flavor, better prices. Discover exclusive burger promotions made for your next great meal.</p>
+                <a class="button button-primary" href="#deals">Explore Deals <span aria-hidden="true">→</span></a>
+                <div class="hero-note">
+                    <span class="hero-note-icon" aria-hidden="true">✦</span>
+                    <span>Freshly made. Always worth it.</span>
+                </div>
+            </div>
+
+            <div class="offers-hero-art" aria-label="A freshly made double cheeseburger">
+                <div class="hero-art-glow"></div>
+                <span class="hero-art-tag">MADE TO<br>MAKE YOUR DAY</span>
+                <img src="../Menu/img/double-bbq.png" alt="Double BBQ cheeseburger">
+                <span class="hero-art-spark hero-art-spark-one" aria-hidden="true">✦</span>
+                <span class="hero-art-spark hero-art-spark-two" aria-hidden="true">✧</span>
+            </div>
+        </section>
+
+        <section class="today-section content-width" aria-labelledby="today-title">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">DON'T MISS OUT</span>
+                    <h2 id="today-title">Today's <span>Special</span></h2>
+                </div>
+                <span class="today-date"><span aria-hidden="true">●</span> LIMITED-TIME FAVORITE</span>
+            </div>
+
+            <article class="featured-deal" data-order-name="Double Cheese Combo">
+                <div class="featured-image">
+                    <span class="featured-badge">TODAY'S PICK</span>
+                    <img src="../Menu/img/double cheese.png" alt="Double cheeseburger served with golden fries">
+                </div>
+                <div class="featured-copy">
+                    <span class="deal-overline">THE DOUBLE CHEESE COMBO</span>
+                    <h3>A little extra<br>goes a long way.</h3>
+                    <p>Two juicy beef patties, melted cheese, crisp lettuce, and golden fries. Your all-time favorite, together in one satisfying combo.</p>
+                    <div class="featured-price">
+                        <del>$14.99</del>
+                        <span class="current-price">$10.99</span>
+                        <span class="price-caption">COMBO PRICE</span>
+                    </div>
+                    <a class="button button-primary" href="../Menu/Menu.HTML#menu">Order Now <span aria-hidden="true">→</span></a>
+                </div>
+                <span class="featured-watermark" aria-hidden="true">SPECIAL</span>
+            </article>
+        </section>
+
+        <section class="deals-section content-width" id="deals" aria-labelledby="deals-title">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">GOOD FOOD, GREAT VALUE</span>
+                    <h2 id="deals-title">Special <span>Deals</span></h2>
+                </div>
+                <p class="section-intro">Find your new favorite at a price you'll love.</p>
+            </div>
+
+            <div class="deals-grid">
+                <article class="deal-card" data-ingredients="Sesame bun|Beef patty|Cheddar cheese|Lettuce and tomato|Crispy fries|Soft drink">
+                    <div class="deal-image">
+                        <img src="./img/burger-combo.png" alt="Burger combo promotion with a 20% off offer">
+                    </div>
+                    <div class="deal-card-content">
+                        <span class="deal-type">BESTSELLER</span>
+                        <h3>Burger Combo</h3>
+                        <p>Classic cheeseburger, crispy fries, and a refreshing drink.</p>
+                        <div class="deal-card-bottom">
+                            <div class="deal-card-price"><del>$12.49</del><strong>$9.99</strong></div>
+                            <a class="deal-link" href="../Menu/Menu.HTML" aria-label="Order the Burger Combo">Order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="deal-card" data-ingredients="Sesame buns|Beef patties|Smoky BBQ sauce|Bacon|Cheese|Lettuce">
+                    <div class="deal-image">
+                        <img src="./img/two-burger.png" alt="Two-burger promotion with a buy one get one offer">
+                    </div>
+                    <div class="deal-card-content">
+                        <span class="deal-type">DOUBLE THE JOY</span>
+                        <h3>Buy 1 Get 1</h3>
+                        <p>Two smoky BBQ bacon burgers. One for you, one to share.</p>
+                        <div class="deal-card-bottom">
+                            <div class="deal-card-price"><del>$19.98</del><strong>$9.99</strong></div>
+                            <a class="deal-link" href="../Menu/Menu.HTML#menu" aria-label="Order the Buy 1 Get 1 deal">Order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="deal-card" data-ingredients="Crispy chicken burger|Seasoned fries|Soft drink">
+                    <div class="deal-image">
+                        <img src="./img/chicken-milk.png" alt="Chicken meal promotion with a 15% off offer">
+                    </div>
+                    <div class="deal-card-content">
+                        <span class="deal-type">CRISPY FAVORITE</span>
+                        <h3>Chicken Meal</h3>
+                        <p>Golden crispy chicken, seasoned fries, and your choice of drink.</p>
+                        <div class="deal-card-bottom">
+                            <div class="deal-card-price"><del>$11.75</del><strong>$9.99</strong></div>
+                            <a class="deal-link" href="../Menu/Menu.HTML" aria-label="Order the Chicken Meal">Order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="deal-card" data-ingredients="Burgers|Crispy chicken|French fries|Soft drinks">
+                    <div class="deal-image">
+                        <img src="./img/family-combo.png" alt="Family combo promotion with a 30% off offer">
+                    </div>
+                    <div class="deal-card-content">
+                        <span class="deal-type">MADE FOR SHARING</span>
+                        <h3>Family Combo</h3>
+                        <p>A table-ready feast with burgers, fries, and drinks for everyone.</p>
+                        <div class="deal-card-bottom">
+                            <div class="deal-card-price"><del>$34.99</del><strong>$24.49</strong></div>
+                            <a class="deal-link" href="../Menu/Menu.HTML" aria-label="Order the Family Combo">Order <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="promo-banner content-width" aria-labelledby="promo-title">
+            <div class="promo-copy">
+                <span class="section-kicker">A LITTLE SOMETHING EXTRA</span>
+                <h2 id="promo-title">Hungry for <span>More?</span></h2>
+                <p>Take 30% off your next order. Good food just got even better.</p>
+                <a class="button button-light" href="../Menu/Menu.HTML#menu">Get the Deal <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="promo-code-wrap">
+                <span class="promo-discount">30<small>% OFF</small></span>
+                <span class="promo-code-label">USE PROMO CODE</span>
+                <div class="promo-code-box">
+                    <code id="promo-code">BURGER30</code>
+                    <button class="copy-code-button" id="copy-code" type="button" aria-label="Copy promo code BURGER30">Copy</button>
+                </div>
+                <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+            <span class="promo-decoration promo-decoration-one" aria-hidden="true">✦</span>
+            <span class="promo-decoration promo-decoration-two" aria-hidden="true">✧</span>
+        </section>
+
+        <section class="benefits-section content-width" aria-labelledby="benefits-title">
+            <div class="section-heading section-heading-centered">
+                <div>
+                    <span class="section-kicker">THE BURGER HOUSE DIFFERENCE</span>
+                    <h2 id="benefits-title">Good Deals. <span>Great Food.</span></h2>
+                </div>
+            </div>
+            <div class="benefits-grid">
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.8 14.8 8l5.8.9-4.2 4.1 1 5.8-5.4-2.8-5.2 2.8 1-5.8-4.3-4.1L9.3 8 12 2.8Z"/><path d="M9.3 12.2 11 14l3.8-4"/></svg>
+                    </span>
+                    <h3>Best Prices</h3>
+                    <p>Thoughtful deals that make every bite even more satisfying.</p>
+                </article>
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M19.7 3.7c-5.5.2-9.6 2-11.8 5.1-1.8 2.5-1.8 5.3-.7 7.3 2.3-4.1 5.3-6.6 8.9-7.8-3.4 1.8-6.1 4.4-8 7.8 1.9 1.1 4.7 1.1 7.2-.7 3.1-2.2 4.9-6.3 5.1-11.7h-.7Z"/><path d="M5.2 20.3c1.7-3.6 4.1-6.2 7.3-8"/></svg>
+                    </span>
+                    <h3>Fresh Food</h3>
+                    <p>Made to order with fresh ingredients and plenty of care.</p>
+                </article>
+                <article class="benefit-card">
+                    <span class="benefit-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M3 7.5h11.5v10H3zM14.5 11h4l2.5 3v3.5h-6.5z"/><circle cx="7.5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 4.5h7M4.5 2h7M3 10.5h8"/></svg>
+                    </span>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot, delicious favorites delivered right to your door.</p>
+                </article>
+            </div>
+        </section>
+
+        <dialog class="offer-detail-dialog" id="offer-detail-dialog" aria-labelledby="offer-detail-title" tabindex="-1" autofocus>
+            <div class="offer-detail-layout">
+                <div class="offer-detail-image">
+                    <img id="offer-detail-image" alt="">
+                </div>
+                <div class="offer-detail-content">
+                    <button class="offer-detail-close" id="offer-detail-close" type="button" aria-label="Close offer details">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                    <span class="offer-detail-type" id="offer-detail-type"></span>
+                    <h2 id="offer-detail-title"></h2>
+                    <p class="offer-detail-description" id="offer-detail-description"></p>
+                    <h3>Included in this deal</h3>
+                    <ul class="offer-ingredients" id="offer-ingredients"></ul>
+                    <p class="offer-detail-note">
+                        Items and ingredients may vary. Please ask us about exact ingredients and allergens.
+                    </p>
+                    <div class="offer-detail-footer">
+                        <div class="offer-detail-prices">
+                            <del id="offer-original-price"></del>
+                            <strong id="offer-current-price"></strong>
+                        </div>
+                        <a class="offer-detail-order" href="../Menu/Menu.HTML#menu">
+                            Order <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="offers-footer" id="contact">
+        <a href="../Home/Home.HTML" class="footer-logo">🍔 Kotlin <span>Burger</span></a>
+        <p>Fresh flavor, made for sharing.</p>
+        <a href="../Menu/Menu.HTML#menu">Explore the menu <span aria-hidden="true">→</span></a>
+    </footer>
+
+    <script src="Offer.js"></script>
+    <script src="../Cart.js"></script>
+</body>
+
+</html>

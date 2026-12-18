@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="Menu.CSS">
+    <link rel="stylesheet" href="../Navbar.CSS">
+    <link rel="stylesheet" href="../Cart.CSS">
+
+    <!-- icon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="../Home/Home.HTML" class="logo">
+            <span class="logo-icon" aria-hidden="true">🍔</span>
+            <span>Kotlin <strong>Burger</strong></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="../Home/Home.HTML">Home</a>
+            <a class="active" aria-current="page" href="../Menu/Menu.HTML">Menu</a>
+            <a href="../About/About.HTML">About</a>
+            <a href="../Offer/Offer.HTML">Offers</a>
+            <a href="../Contact/Contact.HTML">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#" class="cart" aria-label="Shopping cart">🛒</a>
+            <a href="../Menu/Menu.HTML" class="order-btn">Order Now <span>➜</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="menu">
+
+            <div class="menu-header">
+                <!-- title  -->
+                <div class="menu-title">
+                    <span class="subtitle">OUR MENU</span>
+                    <h2>Kotlin <span class="banner">Menu</span></h2>
+                    <p>Discover all your favorites, made fresh with premium ingredients.</p>
+                </div>
+                <form class="menu-search" id="menu-search-form">
+                    <label class="visually-hidden" for="menu-search">Search menu</label>
+                    <span class="search-icon" aria-hidden="true"></span>
+                    <input id="menu-search" type="search" placeholder="Search menu..." autocomplete="off">
+                    <button class="menu-search-button" type="submit" aria-label="Search menu">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.3"></circle>
+                            <path d="m15.5 15.5 4 4"></path>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+            <!-- my category -->
+            <div class="menu-categories" role="group" aria-label="Filter menu by category">
+                <button class="category-button active" type="button" data-category="all" aria-pressed="true">
+                    <span aria-hidden="true">✨</span><span>All</span>
+                </button>
+                <button class="category-button" type="button" data-category="burger" aria-pressed="false">
+                    <span aria-hidden="true">🍔</span><span>Burger</span>
+                </button>
+                <button class="category-button" type="button" data-category="drink" aria-pressed="false">
+                    <span aria-hidden="true">🥤</span><span>Drinks</span>
+                </button>
+                <button class="category-button" type="button" data-category="chicken" aria-pressed="false">
+                    <span aria-hidden="true">🍗</span><span>Chicken</span>
+                </button>
+                <button class="category-button" type="button" data-category="sides" aria-pressed="false">
+                    <span aria-hidden="true">🍟</span><span>Sides</span>
+                </button>
+            </div>
+
+            <div class="menu-price-filter" role="group" aria-label="Filter menu by price range">
+                <span class="menu-price-heading">Price range</span>
+                <label class="menu-price-control" for="menu-min-price">
+                    <span>From $</span>
+                    <input id="menu-min-price" type="number" min="0" step="0.01" inputmode="decimal"
+                        placeholder="Any">
+                </label>
+                <label class="menu-price-control" for="menu-max-price">
+                    <span>To $</span>
+                    <input id="menu-max-price" type="number" min="0" step="0.01" inputmode="decimal"
+                        placeholder="Any">
+                </label>
+                <button class="menu-price-clear" id="menu-price-clear" type="button" hidden>Clear</button>
+            </div>
+
+            <!-- this is about burger  -->
+            <div class="hero-container">
+
+                <!--1 classic burger  -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/classic.png" alt="Classic Burger">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Classic Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(2.5k)</span></span>
+                            <span class="price">$5.99</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Classic Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2 chicken burger  -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/chicken.png" alt="Chicken Burger">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chicken Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(1.8k)</span></span>
+                            <span class="price">$6.99</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 3. Double Cheese Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/double cheese.png" alt="Double Cheese Burger">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Double Cheese Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(3.1k)</span></span>
+                            <span class="price">$8.99</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Double Cheese Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!--4. BBQ Bacon Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/bbq burger.png" alt="BBQ Bacon Burger">
+                    </div>
+                    <div class="burger-info">
+                        <h3>BBQ Bacon Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.7k)</span></span>
+                            <span class="price">$9.99</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add BBQ Bacon Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Classic Beef Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/beef.png" alt="Classic Beef Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Classic Beef Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(1.5k)</span></span>
+                            <span class="price">$7.99</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Classic Beef Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Spicy Chicken Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/spicy.png" alt="Spicy Chicken Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Spicy Chicken Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(1.2k)</span></span>
+                            <span class="price">$8.49</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Spicy Chicken Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 7. Veggie Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/veggie.png" alt="Veggie Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Veggie Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.5 <span class="review-count">(900)</span></span>
+                            <span class="price">$6.49</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Veggie Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Mushroom Swiss Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/mushroom.png" alt="Mushroom Swiss Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Mushroom Swiss Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(980)</span></span>
+                            <span class="price">$9.49</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Mushroom Swiss Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Crispy Fish Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/fish.png" alt="Crispy Fish Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Crispy Fish Burger</h3>
+
+                        <div class="burger-details">
+                            <span class="rating">★ 4.5 <span class="review-count">(850)</span></span>
+                            <span class="price">$7.49</span>
+                        </div>
+
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Crispy Fish Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Triple Beef Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/triple.png" alt="Triple Beef Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Triple Beef Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(2.5k)</span></span>
+                            <span class="price">$12.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Triple Beef Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. Hawaiian Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/hawaiian.png" alt="Hawaiian Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Hawaiian Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(950)</span></span>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Hawaiian Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. Jalapeno Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/jalapeno.png" alt="Jalapeno Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Jalapeno Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(1.2k)</span></span>
+                            <span class="price">$9.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Jalapeno Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!--13. Crispy Chicken Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/crispy-chicken.png" alt="Crispy Chicken Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Crispy Chicken Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.9k)</span></span>
+                            <span class="price">$8.49</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Crispy Chicken Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14. Smoky BBQ Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/smoky.png" alt="Smoky BBQ Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Smoky BBQ Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(1.1k)</span></span>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Smoky BBQ Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 15. Avocado Beef Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/avocado.png" alt="Avocado Beef Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Avocado Beef Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(780)</span></span>
+                            <span class="price">$11.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Avocado Beef Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16. Korean Chicken Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/korean.png" alt="Korean Chicken Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Korean Chicken Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.6k)</span></span>
+                            <span class="price">$9.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Korean Chicken Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- coming soon... -->
+            <h2 id="Coming">Coming Soon...</h2>
+
+            <div class="hero-container">
+                <!-- 17. Double BBQ Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/double-bbq.png" alt="Double BBQ Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Double BBQ Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.3k)</span></span>
+                            <span class="price">$11.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Double BBQ Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 18. Cheese Lover Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/lover.png" alt="Cheese Lover Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Cheese Lover Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(2.0k)</span></span>
+                            <span class="price">$10.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Cheese Lover Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 19. Texas Ranch Burger -->
+                <div class="hero-card" data-category="burger">
+                    <div class="img">
+                        <img src="./img/texas.png" alt="Texas Ranch Burger">
+                    </div>
+
+                    <div class="burger-info">
+                        <h3>Texas Ranch Burger</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(890)</span></span>
+                            <span class="price">$10.49</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Texas Ranch Burger to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="menu-empty-state" id="menu-empty-state" role="status" aria-live="polite" hidden>
+            </p>
+
+            <!-- drink  -->
+            <div class="hero-container">
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/coca.png" alt="Classic Cola">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Classic Cola</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.5 <span class="review-count">(1.2k)</span></span>
+                            <span class="price">$1.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Classic Cola to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 2 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/spite.png" alt="Sprite">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Fresh Sprite</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(980)</span></span>
+                            <span class="price">$1.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Sprite to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 3 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/fanta.png" alt="Fanta Orange">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Fanta Orange</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(850)</span></span>
+                            <span class="price">$1.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Fanta to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 4 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Chocolate Milkshake.png" alt="Chocolate Milkshake">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chocolate Milkshake</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.5k)</span></span>
+                            <span class="price">$3.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Chocolate Milkshake to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 5 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Strawberry Milkshake.png" alt="Strawberry Milkshake">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Strawberry Milkshake</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(920)</span></span>
+                            <span class="price">$3.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Strawberry Milkshake to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 6 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Iced Coffee.png" alt="Iced Coffee">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Iced Coffee</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(760)</span></span>
+                            <span class="price">$2.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Iced Coffee to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 7 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Lemon.png" alt="Lemon Iced Tea">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Lemon Iced Tea</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(680)</span></span>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Lemon Iced Tea to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 8 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Orange.png" alt="Fresh Orange Juice">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Fresh Orange Juice</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(540)</span></span>
+                            <span class="price">$2.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Orange Juice to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 9 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/matcha.png" alt="Iced Matcha">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Iced Matcha Latte</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(430)</span></span>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Matcha Latte to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 10 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Vanilla-Milkshake.png" alt="Vanilla Milkshake">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Vanilla Milkshake</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(620)</span></span>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Vanilla Milkshake to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 11 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Strawberry Soda.png" alt="Strawberry Soda">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Strawberry Soda</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(390)</span></span>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Strawberry Soda to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DRINK 12 -->
+                <div class="hero-card" data-category="drink">
+                    <div class="img">
+                        <img src="./img/drinks/Mineral Water.png" alt="Mineral Water">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Mineral Water</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.5 <span class="review-count">(300)</span></span>
+                            <span class="price">$1.00</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Mineral Water to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 1 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/Chicken-nugget.png" alt="Chicken Nuggets">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Crispy Chicken Nuggets</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(2k)</span></span>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Nuggets to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 2 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/chicken-wing.png" alt="Chicken Wings">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Spicy Chicken Wings</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.5k)</span></span>
+                            <span class="price">$5.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Wings to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 3 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/popcorn.png" alt="Popcorn Chicken">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Popcorn Chicken</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(980)</span></span>
+                            <span class="price">$3.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Popcorn Chicken to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 4 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/chicken-tender.png" alt="Chicken Tenders">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Crispy Chicken Tenders</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.1k)</span></span>
+                            <span class="price">$5.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Tenders to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 5 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/fried.png" alt="Fried Chicken">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Golden Fried Chicken</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.8k)</span></span>
+                            <span class="price">$6.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Fried Chicken to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 6 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/honey.png" alt="Honey Chicken">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Honey Glazed Chicken</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(850)</span></span>
+                            <span class="price">$6.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Honey Chicken to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 7 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/Buffalo.png" alt="Buffalo Wings">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Buffalo Chicken Wings</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(920)</span></span>
+                            <span class="price">$6.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Buffalo Wings to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 8 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/bites.png" alt="Chicken Bites">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chicken Bites</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(700)</span></span>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Bites to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 9 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/drumstick.png" alt="Chicken Drumsticks">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chicken Drumsticks</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.3k)</span></span>
+                            <span class="price">$7.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Chicken Drumsticks to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 10 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/korean.png" alt="Korean Chicken">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Korean Fried Chicken</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.6k)</span></span>
+                            <span class="price">$7.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Korean Chicken to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 11 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/garlic.png" alt="Garlic Chicken">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Garlic Butter Chicken</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(650)</span></span>
+                            <span class="price">$6.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Garlic Chicken to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHICKEN 12 -->
+                <div class="hero-card" data-category="chicken">
+                    <div class="img">
+                        <img src="./img/Chicken/combo.png" alt="Chicken Combo">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chicken Combo Box</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.9k)</span></span>
+                            <span class="price">$9.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Chicken Combo to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 1 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/french-fries.png" alt="French Fries">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Classic French Fries</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(1.5k)</span></span>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add French Fries to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 2 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/cheese-fries.png" alt="Cheese Fries">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Loaded Cheese Fries</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.2k)</span></span>
+                            <span class="price">$3.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Cheese Fries to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 3 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/onion-rings.png" alt="Onion Rings">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Crispy Onion Rings</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(980)</span></span>
+                            <span class="price">$3.00</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Onion Rings to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 4 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/loaded-nachos.png" alt="Loaded Nachos">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Loaded Nachos</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.8 <span class="review-count">(850)</span></span>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Loaded Nachos to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 5 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/cheese-balls.png" alt="Cheese Balls">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Crispy Cheese Balls</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(760)</span></span>
+                            <span class="price">$3.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Cheese Balls to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 6 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/garlic-bread.png" alt="Garlic Bread">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Garlic Bread</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(650)</span></span>
+                            <span class="price">$2.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Garlic Bread to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 7 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/curly-fries.png" alt="Curly Fries">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Seasoned Curly Fries</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.1k)</span></span>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Curly Fries to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 8 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/potato-wedges.png" alt="Potato Wedges">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Potato Wedges</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.7 <span class="review-count">(720)</span></span>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Potato Wedges to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 9 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/mashed-potatoes.png" alt="Mashed Potatoes">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Creamy Mashed Potatoes</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.6 <span class="review-count">(590)</span></span>
+                            <span class="price">$3.25</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Mashed Potatoes to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 10 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/coleslaw.png" alt="Coleslaw">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Fresh Creamy Coleslaw</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.5 <span class="review-count">(480)</span></span>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button" aria-label="Add Coleslaw to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 11 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/mozzarella-sticks.png" alt="Mozzarella Sticks">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Mozzarella Sticks</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(890)</span></span>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Mozzarella Sticks to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDE 12 -->
+                <div class="hero-card" data-category="side">
+                    <div class="img">
+                        <img src="./img/sides/chili-cheese-fries.png" alt="Chili Cheese Fries">
+                    </div>
+                    <div class="burger-info">
+                        <h3>Chili Cheese Fries</h3>
+                        <div class="burger-details">
+                            <span class="rating">★ 4.9 <span class="review-count">(1.3k)</span></span>
+                            <span class="price">$4.99</span>
+                        </div>
+                        <div class="burger-actions">
+                            <button class="cart-btn" type="button"
+                                aria-label="Add Chili Cheese Fries to cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+        </section>
+
+        <dialog class="menu-detail-dialog" id="menu-detail-dialog" aria-labelledby="detail-title" tabindex="-1" autofocus>
+            <div class="menu-detail-layout">
+                <div class="menu-detail-image">
+                    <img id="detail-image" alt="">
+                </div>
+                <div class="menu-detail-content">
+                    <button class="detail-close" id="detail-close" type="button" aria-label="Close food details">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                    <span class="detail-category" id="detail-category"></span>
+                    <h2 id="detail-title"></h2>
+                    <p class="detail-description" id="detail-description"></p>
+                    <div class="detail-meta">
+                        <span class="detail-rating" id="detail-rating"></span>
+                        <strong class="detail-price" id="detail-price"></strong>
+                    </div>
+                    <h3>Ingredients</h3>
+                    <ul class="ingredient-list" id="ingredient-list"></ul>
+                    <p class="ingredient-note">
+                        Ingredient details are a guide. Please ask us about exact recipes and allergens.
+                    </p>
+                    <button class="detail-customize-toggle" id="customize-ingredients" type="button"
+                        aria-expanded="false" aria-controls="ingredient-customizer" hidden>
+                        Customize ingredients
+                    </button>
+                    <section class="ingredient-customizer" id="ingredient-customizer" aria-label="Customize burger ingredients" hidden>
+                        <p>Choose what to include in your burger.</p>
+                        <div class="ingredient-options" id="ingredient-options"></div>
+                        <button class="detail-add-to-order" id="detail-add-to-order" type="button">
+                            Add customized burger to order
+                        </button>
+                    </section>
+                </div>
+            </div>
+        </dialog>
+    </main>
+    <script src="Menu.js"></script>
+    <script src="../Cart.js"></script>
+</body>
+
+</html>
