@@ -26,7 +26,7 @@
                     <strong class="order-total">$0.00</strong>
                 </div>
                 <p class="order-total-note">Order total before taxes or delivery.</p>
-                <a class="order-browse" href="../Menu/Menu.HTML#menu">Add more items</a>
+                <a class="order-browse" href="/Menu/Menu.HTML#menu">Add more items</a>
                 <button class="order-pay" type="button" disabled>Proceed to Payment</button>
                 <button class="order-clear" type="button">Clear order</button>
             </footer>
@@ -80,7 +80,7 @@
             </div>
             <section class="payment-method-panel" data-payment-panel="qr" aria-labelledby="qr-payment-title">
                 <h3 id="qr-payment-title">Pay by QR code</h3>
-                <img class="payment-qr-code" src="../PaymentQR.png"
+                <img class="payment-qr-code" src="/PaymentQR.png"
                     alt="Payment QR code to scan with your banking app">
                 <p>Scan with your banking app and verify the recipient and amount. After paying, tap below and keep your receipt.</p>
                 <button class="payment-confirm-button" type="button">I've completed payment - show receipt</button>
